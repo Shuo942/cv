@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" 
+       content="width=device-width, initial-scale=1">
+    <title>CV de YANG Shuo</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <header>
+      <h1>YANG Shuo, Etudiante</h1>
+    </header>
+    <nav>
+      <a href="index.html#formation">Mes diplômes</a>
+      <a href="experience.html">Mes postes</a>
+	  <a href="langues.html">Langues parlées</a>
+      <a href="savoirfaire.html">Savoir faire</a>
+    </nav>
+    <article>
+	  <section>
+		<h2 id="languages">Langues</h2>
+		<table>
+			<tr>
+				<th>Langue</th><th>Niveau</th>
+			</tr>
+			<tr>
+				<td>Chinois</td><td>Langue maternelle</td>
+			</tr>
+            <tr>
+				<td>Anglais</td><td>Courant</td>
+			</tr>
+            <tr>
+				<td>Français</td><td>Courant</td>
+			</tr>
+		</table>
+	  </section>
+    </article>
+    <footer>
+   
+      <nav>
+    <article>
+	  <section>
+		<h2 id="diplomes">Formation</h2>
+		<table>
+			<tr>
+				<th>Établissement</th><th>Niveau</th><th>Période</th>
+			</tr>
+            <tr>
+				<td>Paris 1</td><td>Master</td><td>2025-</td>
+			</tr>
+            <tr>
+				<td>Université de Pékin</td><td>Licence</td><td>2020-2024</td>
+			</tr>
+		</table>
+	  </section>
+    </article>
+    <footer>
+  
+        <nav>
+    <article>
+	  <section>
+		<h2 id="postes">Experience Profesionnelle</h2> 
+		<table>
+			<tr>
+				<th>Stage dans un centre multimédia</th>
+			</tr>
+		</table>
+	  </section>
+    </article>
+    <footer>
+       <nav>
+    <article>
+	  <section>
+		<h2 id="postes">Savoir faire</h2> 
+		<table>
+			<tr>
+				<th>html</th>
+			</tr>
+		</table>
+	  </section>
+    </article>
+    <footer>
+      <a href="Shuo.Yang@etu.univ-paris1.fr?subject=A%20propos de%20votre%20CV&body=Je%20souhaite%20vous%20recruter">YANG,Shuo</a>, 
+      2025, <a rel="license" href="http://creativecommons.org/licenses/by-nc-sa/4.0/"><img alt="Licence Creative Commons" style="border-width:0" src="https://i.creativecommons.org/l/by-nc-sa/4.0/88x31.png" /></a>.</footer>
+  </body>
+</html>
